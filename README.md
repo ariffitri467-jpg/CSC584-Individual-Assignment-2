@@ -84,12 +84,25 @@ CREATE TABLE Profile (
 
 ## Screenshots
 
+### Add Profile and Saved Profile
 | Add Profile | Saved Profile |
 |---|---|
 | ![Add](screenshots/Form.png) | ![Profile](screenshots/Profile.png) |
 
-| View / Search / Filter | Edit Profile |
-|---|---|
-| ![List](screenshots/ViewProfiles.png) | ![Edit](screenshots/Edit.png) |
+### Duplicate Student ID Check
+![Duplicate](screenshots/Duplicate.png)
 
-> Add `ViewProfiles.png` and `Edit.png` to the `screenshots/` folder after you run the app.
+### View All Profiles and Search
+| View All Profiles | Search Profile |
+|---|---|
+| ![List](screenshots/ViewProfiles.png) | ![Search](screenshots/Search.png) |
+
+### Edit Profile
+| Edit Form | After Update |
+|---|---|
+| ![Edit](screenshots/Edit.png) | ![Edit Saved](screenshots/EditSaved.png) |
+
+### Delete Profile
+| Delete Confirmation | After Delete |
+|---|---|
+| ![Delete](screenshots/Delete.png) | ![Deleted](screenshots/Deleted.png) |
